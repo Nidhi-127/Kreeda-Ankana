@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಕ್ರೀಡಾ-ಅಂಕಣ</string>
+
+    <!-- Kannada Strings -->
+    <string name="home">ಮನೆ</string>
+    <string name="booking">ಬುಕಿಂಗ್</string>
+    <string name="challenges">ಸ್ಪರ್ಧೆಗಳು</string>
+    <string name="scores">ಸ್ಕೋರ್</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="ground_dashboard">ಮೈದಾನ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="todays_schedule">ಇಂದಿನ ವೇಳಾಪಟ್ಟಿ</string>
+    <string name="time_slots">ಸಮಯ ಸ್ಲಾಟ್‌ಗಳು</string>
+    <string name="book_now">ಈಗ ಬುಕ್ ಮಾಡಿ</string>
+    <string name="available">ಲಭ್ಯವಿದೆ</string>
+    <string name="booked">ಬುಕ್ ಆಗಿದೆ</string>
+    <string name="live_status">ಲೈವ್ ಸ್ಥಿತಿ</string>
+    <string name="challenge_board">ಸ್ಪರ್ಧೆ ಫಲಕ</string>
+    <string name="score_wall">ಸ್ಕೋರ್ ಗೋಡೆ</string>
+    <string name="my_profile">ನನ್ನ ಪ್ರೊಫೈಲ್</string>
+    <string name="heritage_badge">ಪರಂಪರೆ ಬ್ಯಾಡ್ಜ್</string>
+    <string name="language_english">ENGLISH</string>
+    <string name="language_kannada">ಕನ್ನಡ</string>
+    <string name="confirm_booking">ಬುಕಿಂಗ್ ದೃಢೀಕರಿಸಿ</string>
+    <string name="select_date">ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="team_name">ತಂಡದ ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="post_challenge">ಸ್ಪರ್ಧೆ ಪೋಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="accept">ಒಪ್ಪಿಕೊಳ್ಳಿ</string>
+    <string name="reply">ಪ್ರತ್ಯುತ್ತರಿಸಿ</string>
+    <string name="post_score">ಸ್ಕೋರ್ ಪೋಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="games_won">ಗೆದ್ದ ಆಟಗಳು</string>
+    <string name="arena_rank">ಅರೇನಾ ರ್ಯಾಂಕ್</string>
+    <string name="log_out">ಲಾಗ್ ಔಟ್</string>
+    <string name="my_bookings">ನನ್ನ ಬುಕಿಂಗ್‌ಗಳು</string>
+    <string name="my_challenges">ನನ್ನ ಸ್ಪರ್ಧೆಗಳು</string>
+    <string name="optimal_play">ಉತ್ತಮ ಆಟ</string>
+    <string name="conditions">ಪರಿಸ್ಥಿತಿಗಳು</string>
+    <string name="ground_booking">ಮೈದಾನ ಬುಕಿಂಗ್</string>
+    <string name="select_slot">ಸ್ಲಾಟ್ ಆಯ್ಕೆಮಾಡಿ</string>
+</resources>

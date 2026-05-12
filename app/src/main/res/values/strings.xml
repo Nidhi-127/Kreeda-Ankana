@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kreeda-Ankana</string>
+
+    <!-- English Strings -->
+    <string name="home">Home</string>
+    <string name="booking">Booking</string>
+    <string name="challenges">Challenges</string>
+    <string name="scores">Scores</string>
+    <string name="profile">Profile</string>
+    <string name="ground_dashboard">Ground Dashboard</string>
+    <string name="todays_schedule">Today\'s Schedule</string>
+    <string name="time_slots">Time Slots</string>
+    <string name="book_now">Book Now</string>
+    <string name="available">Available</string>
+    <string name="booked">Booked</string>
+    <string name="live_status">Live Status</string>
+    <string name="challenge_board">Challenge Board</string>
+    <string name="score_wall">Score Wall</string>
+    <string name="my_profile">My Profile</string>
+    <string name="heritage_badge">Heritage Badge</string>
+    <string name="language_english">ENGLISH</string>
+    <string name="language_kannada">ಕನ್ನಡ</string>
+    <string name="confirm_booking">Confirm Booking</string>
+    <string name="select_date">Select Date</string>
+    <string name="team_name">Enter Team Name</string>
+    <string name="post_challenge">Post Challenge</string>
+    <string name="accept">ACCEPT</string>
+    <string name="reply">REPLY</string>
+    <string name="post_score">Post Score</string>
+    <string name="games_won">Games Won</string>
+    <string name="arena_rank">Arena Rank</string>
+    <string name="log_out">Log Out</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="my_challenges">My Challenges</string>
+    <string name="optimal_play">Optimal Play</string>
+    <string name="conditions">Conditions</string>
+    <string name="ground_booking">GROUND BOOKING</string>
+    <string name="select_slot">Select a Slot</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        We use a fully transparent window so Compose can take full control
+        of the background and system bars via WindowCompat / enableEdgeToEdge().
+        Parent must be a NoActionBar variant so Compose Scaffold handles the app bar.
+    -->
+    <style name="Theme.KreedaAnkana" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Splash screen theme: shows a solid dark background while app initialises -->
+    <style name="Theme.KreedaAnkana.Splash" parent="Theme.KreedaAnkana">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>

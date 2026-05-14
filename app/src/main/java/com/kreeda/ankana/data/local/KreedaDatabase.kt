@@ -10,7 +10,7 @@ import com.kreeda.ankana.data.model.TeamProfile
 
 @Database(
     entities = [Booking::class, TeamProfile::class, MatchResult::class],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 abstract class KreedaDatabase : RoomDatabase() {
@@ -28,7 +28,8 @@ abstract class KreedaDatabase : RoomDatabase() {
                     context.applicationContext,
                     KreedaDatabase::class.java,
                     "kreeda_ankana_db"
-                ).build()
+                ).fallbackToDestructiveMigration()
+                    .build()
                 INSTANCE = instance
                 instance
             }

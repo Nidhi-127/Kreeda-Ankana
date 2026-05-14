@@ -1,5 +1,9 @@
 package com.kreeda.ankana.ui.screens
 
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
@@ -324,9 +328,15 @@ fun HeritageBadgeHero(
                     color = Color.White
                 )
             )
+            val joinDateFormatted = remember(profile?.joinedAt) {
+                val timestamp = profile?.joinedAt ?: System.currentTimeMillis()
+                val sdf = SimpleDateFormat("MMM yyyy", Locale.getDefault())
+                sdf.format(Date(timestamp))
+            }
+
             Text(
-                profile?.let { "${it.teamName} • ${if (isKannada) "ಸೇರಿದ ತಾರೀಖು" else "Joined"} 2024" }
-                    ?: (if (isKannada) "ಜನವರಿ 2024 ರಲ್ಲಿ ಸೇರಿದ್ದಾರೆ" else "Joined Village Arena Jan 2024"),
+                profile?.let { "${it.teamName} • ${if (isKannada) "ಸೇರಿದ ತಾರೀಖು" else "Joined"} $joinDateFormatted" }
+                    ?: (if (isKannada) "$joinDateFormatted ರಲ್ಲಿ ಸೇರಿದ್ದಾರೆ" else "Joined Village Arena $joinDateFormatted"),
                 style = MaterialTheme.typography.bodySmall.copy(color = Color.White.copy(alpha = 0.6f))
             )
 
@@ -565,7 +575,9 @@ fun EditProfileDialog(
                                     gamesWon = profile?.gamesWon ?: 0,
                                     gamesPlayed = profile?.gamesPlayed ?: 0,
                                     arenaRank = profile?.arenaRank ?: 0,
-                                    hasHeritageBadge = profile?.hasHeritageBadge ?: false
+                                    hasHeritageBadge = profile?.hasHeritageBadge ?: false,
+                                    badgeEarnedAt = profile?.badgeEarnedAt,
+                                    joinedAt = profile?.joinedAt ?: System.currentTimeMillis()
                                 )
                             )
                         },

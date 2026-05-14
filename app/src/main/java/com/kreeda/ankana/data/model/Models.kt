@@ -31,7 +31,8 @@ data class TeamProfile(
     val gamesWon: Int = 0,
     val arenaRank: Int = 0,
     val hasHeritageBadge: Boolean = false,
-    val badgeEarnedAt: Long? = null
+    val badgeEarnedAt: Long? = null,
+    val joinedAt: Long = System.currentTimeMillis()
 )
 
 @Entity(tableName = "match_history")
